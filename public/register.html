@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Student Registration</h2>
+    <form method="POST" action="/register">
+      <input type="text" name="name" placeholder="Enter Full Name" required>
+      <input type="email" name="email" placeholder="Enter Email" required>
+      <input type="text" name="course" placeholder="Enter Course Name" required>
+      <button type="submit">Register</button>
+    </form>
+
+    <p><a href="index.html">Back to Login</a></p>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("success")) {
+      alert("Registration Successful!");
+    }
+  </script>
+</body>
+</html>
